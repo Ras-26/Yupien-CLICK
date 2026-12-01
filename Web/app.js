@@ -10,7 +10,7 @@
   // =========================================================
   // 1. KONFIGURASI SUPABASE (ISI DARI PROJECT SUPABASE TEMANMU)
   // =========================================================
-  const SUPABASE_URL = "https://devidxqnirdmwdtufbqc.supabase.co/rest/v1/";
+  const SUPABASE_URL = "https://devidxqnirdmwdtufbqc.supabase.co";
   const SUPABASE_ANON_KEY = "sb_publishable_uiyMX7ENFmTZRQ_MRv424A_4lM512up";
 
   const SESSION_MERCHANT_KEY = "yupien_active_merchant_id";
